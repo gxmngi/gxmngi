@@ -8,7 +8,9 @@ larger solid cat that stays in the ending.
 
     python3 scripts/render_chaos_cat.py
 
-Writes assets/chaos-cat.gif (dark) and assets/chaos-cat-light.gif.
+Writes assets/chaos-cat-v2.gif (dark) and assets/chaos-cat-v2-light.gif.
+The v2 names are intentional: the profile used to ship chaos-cat.gif, and
+browsers kept that cached file after the art changed.
 Requires Pillow. Optional: gifsicle, used when it is on PATH.
 """
 
@@ -705,8 +707,8 @@ def main() -> None:
     dark_imgs, durations = render_theme(DARK, timeline)
     light_imgs, _ = render_theme(LIGHT, timeline)
 
-    dark_path = args.out / "chaos-cat.gif"
-    light_path = args.out / "chaos-cat-light.gif"
+    dark_path = args.out / "chaos-cat-v2.gif"
+    light_path = args.out / "chaos-cat-v2-light.gif"
     save_gif(dark_path, dark_imgs, durations)
     save_gif(light_path, light_imgs, durations)
     check(dark_path)
